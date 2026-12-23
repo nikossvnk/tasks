@@ -11,6 +11,7 @@ import tasks.kmp.generated.resources.acalendar
 import tasks.kmp.generated.resources.android
 import tasks.kmp.generated.resources.apple_reminders
 import tasks.kmp.generated.resources.caldav_server_nextcloud
+import tasks.kmp.generated.resources.ciphwren
 import tasks.kmp.generated.resources.davx5
 import tasks.kmp.generated.resources.davx5_selection_description
 import tasks.kmp.generated.resources.decsync
@@ -21,6 +22,7 @@ import tasks.kmp.generated.resources.etesync_selection_description
 import tasks.kmp.generated.resources.google_tasks_selection_description
 import tasks.kmp.generated.resources.gtasks_GPr_header
 import tasks.kmp.generated.resources.ios
+import tasks.kmp.generated.resources.ic_ciphwren
 import tasks.kmp.generated.resources.ic_davx5_icon_green_bg
 import tasks.kmp.generated.resources.ic_decsync
 import tasks.kmp.generated.resources.ic_etesync
@@ -316,6 +318,14 @@ val worksWithCatalog = listOf(
                     play = "io.silentsuite.android",
                     fdroid = "io.silentsuite.android",
                 ),
+            ),
+            WorksWithEntry(
+                title = Res.string.ciphwren,
+                description = Res.string.etesync_selection_description,
+                iconDrawable = Res.drawable.ic_ciphwren,
+                tintIcon = false,
+                tags = setOf(WorksWithTag.ANDROID, WorksWithTag.SYNC),
+                links = WorksWithLinks(web = "https://www.ciphwren.com/"),
             ),
         ),
     ),
